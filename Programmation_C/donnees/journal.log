@@ -1,0 +1,21 @@
+[2026-12-23 17:54:50] AJOUT     P1 "navigateur" prio=2 arrivee=0 duree=8 mem=212Ko -> PRET
+[2026-12-23 17:54:50] AJOUT     P2 "editeur" prio=3 arrivee=1 duree=4 mem=417Ko -> PRET
+[2026-12-23 17:54:50] AJOUT     P3 "compilateur" prio=1 arrivee=2 duree=9 mem=112Ko -> PRET
+[2026-12-23 17:54:50] AJOUT     P4 "antivirus" prio=4 arrivee=3 duree=5 mem=426Ko -> BLOQUE
+[2026-12-23 17:54:50] AJOUT     P5 "lecteur_audio" prio=2 arrivee=5 duree=3 mem=90Ko -> PRET
+[2026-12-23 17:54:50] AJOUT     P6 "sauvegarde" prio=5 arrivee=6 duree=6 mem=250Ko -> PRET
+[2026-12-23 17:54:50] AJOUT     P7 "terminal" prio=1 arrivee=8 duree=2 mem=50Ko -> BLOQUE
+[2026-12-23 17:54:50] EXEMPLE   jeu de donnees de demonstration charge
+[2026-12-23 17:55:00] AJOUT     P1 "navigateur" prio=2 arrivee=0 duree=8 mem=212Ko -> PRET
+[2026-12-23 17:55:00] AJOUT     P2 "editeur" prio=3 arrivee=1 duree=4 mem=417Ko -> PRET
+[2026-12-23 17:55:00] AJOUT     P3 "compilateur" prio=1 arrivee=2 duree=9 mem=112Ko -> PRET
+[2026-12-23 17:55:00] AJOUT     P4 "antivirus" prio=4 arrivee=3 duree=5 mem=426Ko -> BLOQUE
+[2026-12-23 17:55:00] AJOUT     P5 "lecteur_audio" prio=2 arrivee=5 duree=3 mem=90Ko -> PRET
+[2026-12-23 17:55:00] AJOUT     P6 "sauvegarde" prio=5 arrivee=6 duree=6 mem=250Ko -> PRET
+[2026-12-23 17:55:00] AJOUT     P7 "terminal" prio=1 arrivee=8 duree=2 mem=50Ko -> BLOQUE
+[2026-12-23 17:55:00] EXEMPLE   jeu de donnees de demonstration charge
+[2026-12-23 17:56:20] BLOC      B6 ajoute (6 Ko)
+[2026-12-23 17:56:55] REALLOCATION complete avec First-Fit : 2 processus bloques
+[2026-12-23 17:56:55] REALLOCATION complete avec Best-Fit : 2 processus bloques
+[2026-12-23 17:56:55] REALLOCATION complete avec Worst-Fit : 2 processus bloques
+[2026-12-23 17:56:55] REALLOCATION complete avec First-Fit : 2 processus bloques
